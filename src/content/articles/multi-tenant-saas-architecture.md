@@ -264,7 +264,7 @@ Implement observability that lets you see resource usage per tenant. "Noisy neig
 
 ### Backend & Database
 
-- PostgreSQL — Best-in-class support for RLS, schemas, and JSON. The default choice for multi-tenant SaaS.
+- PostgreSQL — Best-in-class support for RLS, schemas, and JSON. The default choice for multi-tenant SaaS (explore our guide on [SaaS database scaling](/blog/saas-database-scaling) for read replicas and sharding).
 - Supabase / Neon — Managed Postgres with built-in multi-tenancy tooling
 - PlanetScale / Vitess — For MySQL shops needing horizontal sharding at scale
 - Redis — Tenant-scoped caching and rate limiting

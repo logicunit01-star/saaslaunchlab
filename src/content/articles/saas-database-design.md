@@ -205,6 +205,8 @@ With this policy active, any rogue query that forgets the tenant filter cannot r
 
 ## Scalability Strategies for SaaS Databases
 
+For an in-depth walkthrough on diagnosing database bottlenecks, managing replication lag, and evaluating sharding architectures, consult our comprehensive guide on [SaaS database scaling strategies](/blog/saas-database-scaling).
+
 ### Horizontal Scaling
 - **Read Replicas:** Route read-heavy analytical dashboards and GET API traffic to read replicas via load-balanced connection pools, reserving primary database CPU cycles for write transactions.
 - **Tenant-Aware Connection Pooling:** Use PgBouncer in transaction pooling mode to manage thousands of incoming serverless connections without exhausting PostgreSQL process memory.
