@@ -245,7 +245,7 @@ Node.js remains extremely popular because it shares the JavaScript ecosystem wit
 
 ## API Design and Integrations in SaaS Architecture
 
-APIs are the connective tissue of modern SaaS architecture. They allow your frontend to talk to your backend, enable third-party integrations, and power partner or customer developer ecosystems. Getting your API design right early saves enormous refactoring pain later.
+APIs are the connective tissue of modern SaaS architecture. They allow your frontend to talk to your backend, enable third-party integrations, and power partner or customer developer ecosystems. Getting your API design right early saves enormous refactoring pain later. For an in-depth operational blueprint covering security boundaries, multi-tier throttling, and backward compatibility, read our guide on [SaaS API design best practices](/blog/saas-api-design-best-practices).
 
 ### REST vs GraphQL: what's the right choice?
 

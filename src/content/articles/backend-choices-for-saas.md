@@ -199,7 +199,7 @@ A modern SaaS backend architecture includes:
 
 ### Core Components:
 
-- API Layer (REST / GraphQL)
+- API Layer (REST / GraphQL) — see our [SaaS API design best practices](/blog/saas-api-design-best-practices) for authentication, rate limits, and versioning
 - Authentication & Authorization
 - Database (SQL / NoSQL)
 - Background Jobs / Queues
