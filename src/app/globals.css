@@ -707,6 +707,9 @@
   .ml-1 {
     margin-left: calc(var(--spacing) * 1);
   }
+  .ml-1\.5 {
+    margin-left: calc(var(--spacing) * 1.5);
+  }
   .ml-2 {
     margin-left: calc(var(--spacing) * 2);
   }
@@ -1250,11 +1253,17 @@
     border-left-style: var(--tw-border-style);
     border-left-width: 4px;
   }
+  .border-amber-200 {
+    border-color: var(--color-amber-200);
+  }
   .border-amber-200\/80 {
     border-color: color-mix(in oklab, var(--color-amber-200) 80%, transparent);
   }
   .border-amber-500\/20 {
     border-color: color-mix(in oklab, var(--color-amber-500) 20%, transparent);
+  }
+  .border-amber-500\/30 {
+    border-color: color-mix(in oklab, var(--color-amber-500) 30%, transparent);
   }
   .border-amber-500\/40 {
     border-color: color-mix(in oklab, var(--color-amber-500) 40%, transparent);
@@ -1264,6 +1273,9 @@
   }
   .border-emerald-200 {
     border-color: var(--color-emerald-200);
+  }
+  .border-emerald-500\/20 {
+    border-color: color-mix(in oklab, var(--color-emerald-500) 20%, transparent);
   }
   .border-emerald-500\/30 {
     border-color: color-mix(in oklab, var(--color-emerald-500) 30%, transparent);
@@ -1279,6 +1291,9 @@
   }
   .border-rose-300 {
     border-color: var(--color-rose-300);
+  }
+  .border-rose-500\/30 {
+    border-color: color-mix(in oklab, var(--color-rose-500) 30%, transparent);
   }
   .border-sky-100 {
     border-color: var(--color-sky-100);
@@ -1340,6 +1355,9 @@
   .border-transparent {
     border-color: transparent;
   }
+  .bg-amber-50 {
+    background-color: var(--color-amber-50);
+  }
   .bg-amber-50\/60 {
     background-color: color-mix(in oklab, var(--color-amber-50) 60%, transparent);
   }
@@ -1348,6 +1366,9 @@
   }
   .bg-amber-500\/10 {
     background-color: color-mix(in oklab, var(--color-amber-500) 10%, transparent);
+  }
+  .bg-amber-500\/20 {
+    background-color: color-mix(in oklab, var(--color-amber-500) 20%, transparent);
   }
   .bg-amber-950\/40 {
     background-color: color-mix(in oklab, var(--color-amber-950) 40%, transparent);
@@ -1360,6 +1381,9 @@
   }
   .bg-emerald-500 {
     background-color: var(--color-emerald-500);
+  }
+  .bg-emerald-500\/10 {
+    background-color: color-mix(in oklab, var(--color-emerald-500) 10%, transparent);
   }
   .bg-emerald-500\/20 {
     background-color: color-mix(in oklab, var(--color-emerald-500) 20%, transparent);
@@ -1384,6 +1408,15 @@
   }
   .bg-rose-50\/30 {
     background-color: color-mix(in oklab, var(--color-rose-50) 30%, transparent);
+  }
+  .bg-rose-500 {
+    background-color: var(--color-rose-500);
+  }
+  .bg-rose-500\/20 {
+    background-color: color-mix(in oklab, var(--color-rose-500) 20%, transparent);
+  }
+  .bg-rose-600 {
+    background-color: var(--color-rose-600);
   }
   .bg-sky-50 {
     background-color: var(--color-sky-50);
@@ -1818,8 +1851,14 @@
   .text-amber-600 {
     color: var(--color-amber-600);
   }
+  .text-amber-700 {
+    color: var(--color-amber-700);
+  }
   .text-amber-900 {
     color: var(--color-amber-900);
+  }
+  .text-emerald-200 {
+    color: var(--color-emerald-200);
   }
   .text-emerald-300 {
     color: var(--color-emerald-300);
@@ -1838,6 +1877,9 @@
   }
   .text-purple-300 {
     color: var(--color-purple-300);
+  }
+  .text-rose-300 {
+    color: var(--color-rose-300);
   }
   .text-rose-500 {
     color: var(--color-rose-500);
@@ -2055,6 +2097,9 @@
   }
   .\[calculator\:hosting-cost\] {
     calculator: hosting-cost;
+  }
+  .\[calculator\:tech-debt\] {
+    calculator: tech-debt;
   }
   .group-hover\:translate-x-1 {
     &:is(:where(.group):hover *) {

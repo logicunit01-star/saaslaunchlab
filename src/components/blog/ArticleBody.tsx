@@ -6,6 +6,7 @@ import { HostingCostCalculator } from "@/components/tools/HostingCostCalculator"
 import { DevCostCalculator } from "@/components/tools/DevCostCalculator";
 import { DatabaseScalingCalculator } from "@/components/tools/DatabaseScalingCalculator";
 import { ApiRateLimitCalculator } from "@/components/tools/ApiRateLimitCalculator";
+import { TechDebtCalculator } from "@/components/tools/TechDebtCalculator";
 
 interface ArticleBodyProps {
   content: string;
@@ -98,6 +99,16 @@ export function ArticleBody({ content }: ArticleBodyProps) {
     if (!block) continue;
 
     // 0. Interactive Custom Calculators & Tools
+    if (
+      block === ":::calculator-tech-debt" ||
+      block === ":::calculator-technical-debt" ||
+      block === "[calculator:tech-debt]" ||
+      block === ":::tech-debt-calculator"
+    ) {
+      elements.push(<TechDebtCalculator key={i} />);
+      continue;
+    }
+
     if (
       block === ":::calculator-api-rate-limit" ||
       block === ":::calculator-api-design" ||

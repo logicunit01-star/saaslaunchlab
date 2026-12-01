@@ -139,7 +139,7 @@ A technically solid product with a confusing first-run experience will still los
 
 ### 7. Iterate and scale
 
-Post-launch, the product enters a continuous loop: usage analytics and support tickets inform the next sprint, churn and activation metrics get tracked weekly, and the architecture gets revisited as load increases. This stage is permanent it's the actual day-to-day of running a SaaS business.
+Post-launch, the product enters a continuous loop: usage analytics and support tickets inform the next sprint, churn and activation metrics get tracked weekly, and the architecture gets revisited as load increases. Managing accumulating [SaaS technical debt](/blog/saas-technical-debt) alongside feature delivery ensures this iteration loop stays fast over time. This stage is permanent it's the actual day-to-day of running a SaaS business.
 
 Learn About: [How to Scale a SaaS Business](/blog/how-to-scale-a-saas-business)
 
