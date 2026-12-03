@@ -138,7 +138,7 @@ headings:
 
 Choosing the right pricing model is one of the most important decisions when launching or growing a Software-as-a-Service (SaaS) business. Your pricing determines how customers pay, how your revenue grows, and whether your business can remain profitable as it scales.
 
-A SaaS product may have excellent features, solve an important problem, and offer a great user experience. However, the wrong pricing structure can make it difficult to attract customers, convert free trials, and generate sustainable recurring revenue.
+A SaaS product may have excellent features, solve an important problem, and offer a great user experience. However, the wrong pricing structure can make it difficult to attract customers, convert free trials, and grow [SaaS MRR and ARR](/blog/saas-mrr-vs-arr) sustainably.
 
 Three of the most common SaaS pricing models are **flat-rate pricing, per-user pricing, and usage-based pricing**. Each model works differently and suits different products, customers, and business objectives.
 

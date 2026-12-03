@@ -7,6 +7,7 @@ import { DevCostCalculator } from "@/components/tools/DevCostCalculator";
 import { DatabaseScalingCalculator } from "@/components/tools/DatabaseScalingCalculator";
 import { ApiRateLimitCalculator } from "@/components/tools/ApiRateLimitCalculator";
 import { TechDebtCalculator } from "@/components/tools/TechDebtCalculator";
+import { MrrArrCalculator } from "@/components/tools/MrrArrCalculator";
 
 interface ArticleBodyProps {
   content: string;
@@ -99,6 +100,16 @@ export function ArticleBody({ content }: ArticleBodyProps) {
     if (!block) continue;
 
     // 0. Interactive Custom Calculators & Tools
+    if (
+      block === ":::calculator-mrr-arr" ||
+      block === ":::calculator-mrr" ||
+      block === "[calculator:mrr-arr]" ||
+      block === ":::mrr-arr-calculator"
+    ) {
+      elements.push(<MrrArrCalculator key={i} />);
+      continue;
+    }
+
     if (
       block === ":::calculator-tech-debt" ||
       block === ":::calculator-technical-debt" ||

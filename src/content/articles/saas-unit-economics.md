@@ -133,7 +133,7 @@ headings:
     id: about-saas-launch-lab
 ---
 
-A SaaS business can increase its subscribers, monthly recurring revenue (MRR), and annual recurring revenue (ARR) while still losing money on every new customer. The reason is often weak unit economics.
+A SaaS business can increase its subscribers and recurring revenue ([MRR vs ARR](/blog/saas-mrr-vs-arr)) while still losing money on every new customer. The reason is often weak unit economics.
 
 **SaaS unit economics** measures how much value a business generates from an individual customer compared with the cost of acquiring and serving that customer. Four essential metrics help founders understand this relationship: **Customer Acquisition Cost (CAC)**, **Customer Lifetime Value (LTV)**, **Average Revenue Per User (ARPU)**, and **gross margin**.
 
