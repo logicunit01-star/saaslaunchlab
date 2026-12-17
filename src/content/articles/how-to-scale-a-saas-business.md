@@ -104,7 +104,7 @@ A general benchmark worth aiming for: annual churn under 5-7% for SMB-focused Sa
 
 ## 4. Automate Operations Before You Hire
 
-A [common scaling mistake](/blog/why-most-saas-mvps-fail) is throwing headcount at a process problem. Before hiring, ask whether the bottleneck can be automated:
+A [common scaling mistake](/blog/why-most-saas-mvps-fail) is throwing headcount at a process problem—whether that means over-hiring sales reps instead of evaluating [product-led growth vs sales-led growth](/blog/product-led-growth-vs-sales-led-growth), or running manual workflows. Before hiring, ask whether the bottleneck can be automated:
 
 - Onboarding: self-serve product tours and in-app guidance reduce dependence on manual demos
 - Support: a solid knowledge base and chatbot triage can resolve a large share of tier-1 tickets

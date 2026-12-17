@@ -8,6 +8,7 @@ import { DatabaseScalingCalculator } from "@/components/tools/DatabaseScalingCal
 import { ApiRateLimitCalculator } from "@/components/tools/ApiRateLimitCalculator";
 import { TechDebtCalculator } from "@/components/tools/TechDebtCalculator";
 import { MrrArrCalculator } from "@/components/tools/MrrArrCalculator";
+import { PlgVsSlgCalculator } from "@/components/tools/PlgVsSlgCalculator";
 
 interface ArticleBodyProps {
   content: string;
@@ -100,6 +101,16 @@ export function ArticleBody({ content }: ArticleBodyProps) {
     if (!block) continue;
 
     // 0. Interactive Custom Calculators & Tools
+    if (
+      block === ":::calculator-plg-slg" ||
+      block === ":::calculator-plg-vs-slg" ||
+      block === "[calculator:plg-vs-slg]" ||
+      block === ":::plg-slg-calculator"
+    ) {
+      elements.push(<PlgVsSlgCalculator key={i} />);
+      continue;
+    }
+
     if (
       block === ":::calculator-mrr-arr" ||
       block === ":::calculator-mrr" ||

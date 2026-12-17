@@ -107,7 +107,7 @@ A few things make SaaS sales its own discipline:
 
 - Recurring revenue model: Success is measured in Monthly Recurring Revenue (MRR) and Annual Recurring Revenue (ARR), not one-time transactions.
 - Low switching costs: Customers can cancel anytime, so retention has to be earned every renewal cycle.
-- Free trials and freemium models: Many SaaS products let buyers "try before they buy," shifting part of the sales process to the product itself.
+- Free trials and freemium models: Many SaaS products adopt [product-led growth vs sales-led growth](/blog/product-led-growth-vs-sales-led-growth) motions so buyers can "try before they buy," shifting part of the evaluation process directly into the software.
 - Shorter or self-serve cycles for smaller deals: Simple tools can sell themselves through a website, while complex platforms still need a human sales process.
 - Customer success as a sales function: In SaaS, the account doesn't stop being "sales" after onboarding. Churn prevention is part of the job.
 
